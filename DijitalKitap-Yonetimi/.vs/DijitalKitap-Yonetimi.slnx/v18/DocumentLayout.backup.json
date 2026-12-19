@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|c:\\users\\m\u00FCsl\u00FCm\\desktop\\\u00F6devler 2. s\u0131n\u0131f\\g\u00F6rsel kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\dijitalkitap-yonetimi\\dijitalkitap-yonetimi\\frm_anasayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|solutionrelative:dijitalkitap-yonetimi\\frm_anasayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\dijitalkitap-yonetimi\\frm_giris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|solutionrelative:dijitalkitap-yonetimi\\frm_giris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|c:\\users\\m\u00FCsl\u00FCm\\desktop\\\u00F6devler 2. s\u0131n\u0131f\\g\u00F6rsel kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\dijitalkitap-yonetimi\\dijitalkitap-yonetimi\\frm_anasayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|solutionrelative:dijitalkitap-yonetimi\\frm_anasayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|c:\\users\\m\u00FCsl\u00FCm\\desktop\\\u00F6devler 2. s\u0131n\u0131f\\g\u00F6rsel kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\dijitalkitap-yonetimi\\dijitalkitap-yonetimi\\frm_kitapdetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|solutionrelative:dijitalkitap-yonetimi\\frm_kitapdetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\dijitalkitap-yonetimi\\frm_kitapdetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|solutionrelative:dijitalkitap-yonetimi\\frm_kitapdetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|c:\\users\\m\u00FCsl\u00FCm\\desktop\\\u00F6devler 2. s\u0131n\u0131f\\g\u00F6rsel kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\dijitalkitap-yonetimi\\dijitalkitap-yonetimi\\pdfyardimcisi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|solutionrelative:dijitalkitap-yonetimi\\pdfyardimcisi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|c:\\users\\m\u00FCsl\u00FCm\\desktop\\\u00F6devler 2. s\u0131n\u0131f\\g\u00F6rsel kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\dijitalkitap-yonetimi\\dijitalkitap-yonetimi\\veritabani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|solutionrelative:dijitalkitap-yonetimi\\veritabani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\dijitalkitap-yonetimi\\frm_kutuphane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|solutionrelative:dijitalkitap-yonetimi\\frm_kutuphane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\dijitalkitap-yonetimi\\frm_kitapekleduzenle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|solutionrelative:dijitalkitap-yonetimi\\frm_kitapekleduzenle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|c:\\users\\m\u00FCsl\u00FCm\\desktop\\\u00F6devler 2. s\u0131n\u0131f\\g\u00F6rsel kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\dijitalkitap-yonetimi\\dijitalkitap-yonetimi\\kullanici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{635B839D-5EBE-03D4-F4ED-65B07FA64620}|DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi.csproj|solutionrelative:dijitalkitap-yonetimi\\kullanici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frm_AnaSayfa.cs",
+              "DocumentMoniker": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_AnaSayfa.cs",
+              "RelativeDocumentMoniker": "DijitalKitap-Yonetimi\\frm_AnaSayfa.cs",
+              "ToolTip": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_AnaSayfa.cs",
+              "RelativeToolTip": "DijitalKitap-Yonetimi\\frm_AnaSayfa.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAApwI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:26:43.863Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frm_AnaSayfa.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_AnaSayfa.cs",
+              "RelativeDocumentMoniker": "DijitalKitap-Yonetimi\\frm_AnaSayfa.cs",
+              "ToolTip": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_AnaSayfa.cs [Tasar\u0131m]",
+              "RelativeToolTip": "DijitalKitap-Yonetimi\\frm_AnaSayfa.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:26:29.865Z",
+              "EditorCaption": " [Tasar\u0131m]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PdfYardimcisi.cs",
+              "DocumentMoniker": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\PdfYardimcisi.cs",
+              "RelativeDocumentMoniker": "DijitalKitap-Yonetimi\\PdfYardimcisi.cs",
+              "ToolTip": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\PdfYardimcisi.cs",
+              "RelativeToolTip": "DijitalKitap-Yonetimi\\PdfYardimcisi.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAwGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T20:38:32.578Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frm_KitapDetay.cs",
+              "DocumentMoniker": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_KitapDetay.cs",
+              "RelativeDocumentMoniker": "DijitalKitap-Yonetimi\\frm_KitapDetay.cs",
+              "ToolTip": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_KitapDetay.cs",
+              "RelativeToolTip": "DijitalKitap-Yonetimi\\frm_KitapDetay.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAAwNgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T20:36:05.487Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frm_Giris.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_Giris.cs",
+              "RelativeDocumentMoniker": "DijitalKitap-Yonetimi\\frm_Giris.cs",
+              "ToolTip": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_Giris.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "DijitalKitap-Yonetimi\\frm_Giris.cs [Tasar\u0131m]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T20:26:43.287Z",
+              "EditorCaption": " [Tasar\u0131m]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frm_KitapDetay.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_KitapDetay.cs",
+              "RelativeDocumentMoniker": "DijitalKitap-Yonetimi\\frm_KitapDetay.cs",
+              "ToolTip": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_KitapDetay.cs [Design]",
+              "RelativeToolTip": "DijitalKitap-Yonetimi\\frm_KitapDetay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T20:39:50.598Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Veritabani.cs",
+              "DocumentMoniker": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\Veritabani.cs",
+              "RelativeDocumentMoniker": "DijitalKitap-Yonetimi\\Veritabani.cs",
+              "ToolTip": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\Veritabani.cs",
+              "RelativeToolTip": "DijitalKitap-Yonetimi\\Veritabani.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T20:23:59.599Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frm_Kutuphane.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_Kutuphane.cs",
+              "RelativeDocumentMoniker": "DijitalKitap-Yonetimi\\frm_Kutuphane.cs",
+              "ToolTip": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\en_son_Hali\\yedek2\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_Kutuphane.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\en_son_Hali\\yedek2\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_Kutuphane.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T20:19:27.887Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frm_KitapEkleDuzenle.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_KitapEkleDuzenle.cs",
+              "RelativeDocumentMoniker": "DijitalKitap-Yonetimi\\frm_KitapEkleDuzenle.cs",
+              "ToolTip": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\en_son_Hali\\yedek2\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_KitapEkleDuzenle.cs [Tasar\u0131m]",
+              "RelativeToolTip": "..\\..\\en_son_Hali\\yedek2\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\frm_KitapEkleDuzenle.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T20:19:21.665Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Kullanici.cs",
+              "DocumentMoniker": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\Kullanici.cs",
+              "RelativeDocumentMoniker": "DijitalKitap-Yonetimi\\Kullanici.cs",
+              "ToolTip": "C:\\Users\\M\u00FCsl\u00FCm\\Desktop\\\u00D6devler 2. S\u0131n\u0131f\\G\u00F6rsel Kodlama\\dijital-kitap\\di\u011Ferleri sap\u0131tt\u0131 burdan devam\\DijitalKitap-Yonetimi\\DijitalKitap-Yonetimi\\Kullanici.cs",
+              "RelativeToolTip": "DijitalKitap-Yonetimi\\Kullanici.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T20:19:08.318Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.exe
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.deps.json
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.runtimeconfig.json
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.pdb
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_AnaSayfa.resources
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_Giris.resources
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_KitapDetay.resources
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_KitapEkleDuzenle.resources
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_Kutuphane.resources
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.csproj.GenerateResource.cache
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.AssemblyInfoInputs.cache
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.AssemblyInfo.cs
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.csproj.CoreCompileInputs.cache
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\refint\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.pdb
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.genruntimeconfig.cache
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\ref\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Dersde yapılanlar 2.sınıf\Görsel programlama\hafta5\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalK.1BDE59CD.Up2Date
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.exe
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.deps.json
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.runtimeconfig.json
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.pdb
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_AnaSayfa.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_Giris.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_KitapDetay.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_KitapEkleDuzenle.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_Kutuphane.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.csproj.GenerateResource.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.AssemblyInfoInputs.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.AssemblyInfo.cs
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.csproj.CoreCompileInputs.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\refint\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.pdb
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.genruntimeconfig.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\ref\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalK.1BDE59CD.Up2Date
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.exe
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.deps.json
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.runtimeconfig.json
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.runtimeconfig.dev.json
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.pdb
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\Microsoft.Data.Sqlite.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\SQLitePCLRaw.core.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\android-arm\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\android-arm64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\android-x64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\android-x86\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\ios-arm\native\e_sqlite3.a
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\ios-arm64\native\e_sqlite3.a
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\iossimulator-arm64\native\e_sqlite3.a
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\iossimulator-x64\native\e_sqlite3.a
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.csproj.AssemblyReference.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_AnaSayfa.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_Giris.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_KitapDetay.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_KitapEkleDuzenle.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_Kutuphane.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.csproj.GenerateResource.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.AssemblyInfoInputs.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.AssemblyInfo.cs
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.csproj.CoreCompileInputs.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalK.1BDE59CD.Up2Date
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\refint\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.pdb
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.genruntimeconfig.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\en_son_Hali\yedek2\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\ref\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.exe
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.deps.json
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.runtimeconfig.json
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.runtimeconfig.dev.json
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\DijitalKitap-Yonetimi.pdb
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\Microsoft.Data.Sqlite.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\PdfSharp.BarCodes.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\PdfSharp.Charting.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\PdfSharp.Cryptography.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\PdfSharp.License.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\PdfSharp.Quality.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\PdfSharp.Shared.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\PdfSharp.Snippets.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\PdfSharp.System.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\PdfSharp.WPFonts.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\PdfSharp.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\SQLitePCLRaw.core.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\android-arm\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\android-arm64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\android-x64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\android-x86\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\ios-arm\native\e_sqlite3.a
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\ios-arm64\native\e_sqlite3.a
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\iossimulator-arm64\native\e_sqlite3.a
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\iossimulator-x64\native\e_sqlite3.a
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\bin\Debug\net10.0-windows\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.csproj.AssemblyReference.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_AnaSayfa.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_Giris.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_KitapDetay.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_KitapEkleDuzenle.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap_Yonetimi.frm_Kutuphane.resources
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.csproj.GenerateResource.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.AssemblyInfoInputs.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.AssemblyInfo.cs
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.csproj.CoreCompileInputs.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalK.1BDE59CD.Up2Date
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\refint\DijitalKitap-Yonetimi.dll
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.pdb
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\DijitalKitap-Yonetimi.genruntimeconfig.cache
+C:\Users\Müslüm\Desktop\Ödevler 2. Sınıf\Görsel Kodlama\dijital-kitap\diğerleri sapıttı burdan devam\DijitalKitap-Yonetimi\DijitalKitap-Yonetimi\obj\Debug\net10.0-windows\ref\DijitalKitap-Yonetimi.dll
